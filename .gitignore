@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+gandharwa_tmp*
+*.log
+gandharwa_core.py.bak
